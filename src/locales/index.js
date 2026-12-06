@@ -1,11 +1,13 @@
 import en from './en.js';
 import no from './no.js';
 import de from './de.js';
+import nl from './nl.js';
 
 export const LOCALES = {
   en,
   no,
   de,
+  nl,
 };
 
 export function resolveLanguageKey(configLanguage, hassLanguage) {
@@ -17,6 +19,10 @@ export function resolveLanguageKey(configLanguage, hassLanguage) {
 
   if (preferred === 'de' || preferred.startsWith('de-')) {
     return 'de';
+  }
+
+  if (preferred === 'nl' || preferred.startsWith('nl-')) {
+    return 'nl';
   }
 
   return 'en';

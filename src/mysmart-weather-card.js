@@ -136,6 +136,7 @@ class MySmartWeatherCard extends LitElement {
                 { value: 'en', label: 'English' },
                 { value: 'no', label: 'Norwegian' },
                 { value: 'de', label: 'German' },
+                { value: 'nl', label: 'Dutch' },
               ],
             },
           },
@@ -1767,6 +1768,7 @@ class MySmartWeatherCardEditor extends LitElement {
             <option value="en">English</option>
             <option value="no">Norwegian</option>
             <option value="de">German</option>
+            <option value="nl">Dutch</option>
           </select>
         </label>
 
